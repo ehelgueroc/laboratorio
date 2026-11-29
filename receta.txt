@@ -1,0 +1,3 @@
+receta de prueba
+ingrediente 1
+ingrediente 2
